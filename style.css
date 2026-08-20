@@ -1,0 +1,300 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.flex-container {
+    position: relative;
+}
+.sky {
+    width: 1920px;
+    height: 300px;
+    position: relative;
+}
+.house {
+    width: 1920px;
+    height: 400px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
+.box1 {
+    width: 1920px;
+    height: 20px;
+    background: #58f758;
+    position: absolute;
+    top: 300px;
+}
+.road1 {
+    width: 1920px;
+    height: 240px;
+    position: absolute;
+    top: 320px;
+    right: 0px;
+}
+.box2 {
+    
+    width: 1920px;
+    height: 75px;
+    background: #313030;
+    position: absolute;
+    top: 560px;
+}
+.road2{
+    width: 1920px;
+    height: 240px;
+    position: absolute;
+    top: 630px;
+    right: 0px;
+}
+.bird1 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    top: 95px;
+    right: 1575px;
+
+}
+.bird2 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    top: 60px;
+    right: 1000px;
+}
+.pole1 {
+    width: 100px;
+    height: 150px;
+    position: absolute;
+    top: 290px;
+    right: 140px;
+}
+
+.pole2 {
+    width: 100px;
+    height: 150px;
+    position: absolute;
+    top: 505px;
+    right: 380px;
+}
+
+.pole3 {
+    width: 100px;
+    height: 150px;
+    position: absolute;
+    top: 505px;
+    right: 700px;
+}
+
+.direction1 {
+    width: 200px;
+    height: 240px;
+    position: absolute;
+    top: 460px;
+    right: 500px;
+}
+.direction2 {
+    width: 200px;
+    height: 240px;
+    position: absolute;
+    top: 460px;
+    right: 1450px;
+}
+
+.aeroplane {
+    width: 400px;
+    height: 130px;
+    position: absolute;
+    right: 0px;
+    left: 0px;
+    animation: aeroplane 2s linear 1s infinite;
+}
+
+@keyframes aeroplane{
+    from {
+        transform: translate(1800px, 0px);
+    }
+    to {
+        transform: translate(0px, 0px);
+    }
+}
+
+.helicopter {
+    width: 200px;
+    height: 190px;
+    position: absolute;
+    top: 60px;
+    right: 0px;
+    left: 0px;
+    animation: helicopter 4s linear 0.5s infinite;
+}
+
+@keyframes helicopter{
+    from {
+        transform: translate(1800px, 0px);
+    }
+    to {
+        transform: translate(0px, 0px);
+    }
+}
+.girl {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    top: 280px;
+    right: 0px;
+    left: 0px;
+    animation: girl 10s linear 0.5s infinite;
+}
+@keyframes girl{
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(1800px, 0px);
+    }
+}
+.boy {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    top: 280px;
+    right: -10px;
+    left: -100px;
+    animation: boy 13s linear 5s infinite;
+}
+@keyframes boy{
+    from {
+        transform: translate(2000px, 0px);
+    }
+    to {
+        transform: translate(px, 0px);
+    }
+}
+.car1 {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    top: 380px;
+    right: -10px;
+    left: -100px;
+    animation: car 4s linear 1s infinite;
+}
+@keyframes car{
+    from {
+        transform: translate(2000px, 0px);
+    }
+    to {
+        transform: translate(px, 0px);
+    }
+}
+
+.bike {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    top: 380px;
+    right: -10px;
+    left: -100px;
+    animation: bike 4s linear 1s infinite;
+}
+@keyframes bike{
+    from {
+        transform: translate(1600px, 0px);
+    }
+    to {
+        transform: translate(px, 0px);
+    }
+}
+
+.truck {
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    top: 450px;
+    right: -10px;
+    left: -100px;
+    animation: truck 3s linear 1s infinite;
+}
+@keyframes truck{
+    from {
+        transform: translate(1800px, 0px);
+    }
+    to {
+        transform: translate(px, 0px);
+    }
+}
+
+.sport-car {
+    width: 180px;
+    height: 50px;
+    position: absolute;
+    top: 700px;
+    right: -10px;
+    left: -100px;
+    animation: sport 2s linear 1s infinite;
+}
+@keyframes sport{
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(1800px, 0px);
+    }
+}
+
+.trailer {
+    width: 250px;
+    height: 200px;
+    position: absolute;
+    top: 715px;
+    right: -10px;
+    left: -100px;
+    animation: trailer 6s linear 1s infinite;
+}
+@keyframes trailer{
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(1800px, 0px);
+    }
+}
+
+.car2 {
+    width: 220px;
+    height: 170px;
+    position: absolute;
+    top: 725px;
+    right: -10px;
+    left: -100px;
+    animation: car2 3s linear 1s infinite;
+}
+@keyframes car2{
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(2000px, 0px);
+    }
+}
+
+.bysicle {
+    width: 120px;
+    height: 120px;
+    position: absolute;
+    top: 740px;
+    right: -10px;
+    left: -100px;
+    animation: bysicle 7s linear 4s infinite;
+}
+@keyframes bysicle{
+    from {
+        transform: translate(0px, 0px);
+    }
+    to {
+        transform: translate(1600px, 0px);
+    }
+}
+
